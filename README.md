@@ -20,3 +20,7 @@ open target/Freedom.app
 Then grant **Full Disk Access** to Freedom in System Settings › Privacy & Security, or some folders (Mail, containers, the Trash) can't be read.
 
 Built with [egui/eframe](https://github.com/emilk/egui), [jwalk](https://github.com/Byron/jwalk) and [trash](https://github.com/Byron/trash-rs).
+
+## License
+
+MIT, see [LICENSE](LICENSE).
